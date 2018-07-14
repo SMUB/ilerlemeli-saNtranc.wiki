@@ -1,0 +1,1 @@
+# Kesin olmayan tasarım fikirleri
