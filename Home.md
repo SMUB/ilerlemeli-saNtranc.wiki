@@ -3,7 +3,7 @@ Welcome to the ilerlemeli-saNtranc wiki!
 # Konsept
 Vatandaş goygoylu saNtranç oynasın.
 
-## asimetrik taşlar.
+## Asimetrik taşlar.
 1. Başlangıçta az sayıda dandik taşa (piyon) başlıyoruz.
 2. İlerlemeli olacak. 
 3. Oyuncunun en gerideki taşı hep tablonun dibinde olacak şekilde hareket edilecek
@@ -20,22 +20,21 @@ Vatandaş goygoylu saNtranç oynasın.
 3. ORK! olabilir
 4. Renkli dikdörtgenler olabilir
 ## Düşman yerleşimi
-Predetermined olabilir.
-Random olabilir
-Prosedürlü olabilir (Roglike, setpiece)
-Sabit yapı gelebilir
+1. Predetermined olabilir.
+2. Random olabilir
+3. Prosedürlü olabilir (Roglike, setpiece)
+4. Sabit yapı gelebilir
 ## Zorluk kaynakları
-Masadaki taşların hareketine aykırı düşman gelmesi
-Düşük sayıda düşmanların atikleşmesi
-Yüksek sayıda düşmanların her hamleye CEV B VEREBİLMESİ
-Yapay zeka
-Düşman çok canlı taşları ayırt etmesin hepsine eşit saldırsın
-Gelişim Sistemi
-
-Taş edinme \ taş gelişmesi
-Meritokratik(XPsistemli)
-Aristokratik(taşlar sabit)
-sosyalist(düzenli ödül)
+1. Masadaki taşların hareketine aykırı düşman gelmesi
+2. Düşük sayıda düşmanların atikleşmesi
+3. Yüksek sayıda düşmanların her hamleye CEV B VEREBİLMESİ
+4. Yapay zeka
+5. Düşman çok canlı taşları ayırt etmesin hepsine eşit saldırsın
+## Gelişim Sistemi
+1. Taş edinme \ taş gelişmesi
+2. Meritokratik(XPsistemli)
+3. Aristokratik(taşlar sabit)
+4. sosyalist(düzenli ödül)
 
 
 
