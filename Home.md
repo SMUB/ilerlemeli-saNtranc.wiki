@@ -28,8 +28,8 @@ Vatandaş goygoylu saNtranç oynasın.
 1. Masadaki taşların hareketine aykırı düşman gelmesi
 2. Düşük sayıda düşmanların atikleşmesi
 3. Yüksek sayıda düşmanların her hamleye CEV B VEREBİLMESİ
-4. Yapay zeka
-5. Düşman çok canlı taşları ayırt etmesin hepsine eşit saldırsın
+## Yapay zeka
+1. Düşman çok canlı taşları ayırt etmesin hepsine eşit saldırsın
 ## Gelişim Sistemi
 1. Taş edinme \ taş gelişmesi
 2. Meritokratik(XPsistemli)
