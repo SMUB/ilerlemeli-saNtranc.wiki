@@ -2,7 +2,7 @@ Welcome to the ilerlemeli-saNtranc wiki!
 
 son hali.
 
-# Konsept
+# Konsept (FAZ 1)
 Vatandaş goygoylu saNtranç oynasın.
 
 ## A Asimetrik taşlar.
@@ -38,7 +38,16 @@ Puan basarak gelişimsiz taş alma. (Level up yok)
 
 
 
+***
+
+***
+# FAZ 2
+
+* Oyuncu piyonları önüdeki 3 kareye ilerleyebilsin, zombiler normal ilerlesin.
+* Şah ve vezir için kamuoyu yoklaması
+* Flowchart ve mockuplar
+* Vatandaşlara skin ekletecek protokol
+* Oyun layoutunun responsive olması ve mobil browserda sıkıntı çıkmaması. Hem dik hem yatay lazım
 
 
-
-
+***
