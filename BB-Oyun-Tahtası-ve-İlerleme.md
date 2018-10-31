@@ -1,0 +1,1 @@
+Oyun Tahtası ve ilerleme mekanikleri.
