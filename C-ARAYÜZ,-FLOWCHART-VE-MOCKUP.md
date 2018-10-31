@@ -1,0 +1,1 @@
+Burada arayüz, flowchart ve mockup olacak.
