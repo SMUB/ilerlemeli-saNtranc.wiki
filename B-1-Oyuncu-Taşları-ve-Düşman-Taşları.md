@@ -1,0 +1,1 @@
+Taşların açıklamaları
