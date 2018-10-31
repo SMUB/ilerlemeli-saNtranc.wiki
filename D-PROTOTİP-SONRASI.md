@@ -1,0 +1,1 @@
+Prototip sonrası aşamalara dair fikirler buraya gelecek.
