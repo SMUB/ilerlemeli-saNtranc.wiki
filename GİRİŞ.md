@@ -10,5 +10,14 @@
 3. Anlaşılır bir youtube serisi çıkarmak.
 
 # OYUN MEKANİKLERİ
-Oyun mekaniklerinin amacı, satranç oyununu baz alarak, sabit tahta yerine sürekli ilerleyen bir savaş alanını sembolize etmek.  
+Oyun mekaniklerinin amacı, satranç oyununu (serbestçe) baz alarak, sabit tahta yerine sürekli ilerleyen bir savaş alanını sembolize etmek.
+
+Not: Düz satranç modülü de olabilir.
+
+Prototipteki oyun mekanikleri, ileride çeşitlendirilecek mekaniklere temel oluşturmalı.
+
+# İLERLEME TAKİBİ
+İlerleme takibi, [(Youtube Playlisti)](https://www.youtube.com/watch?v=UM2CCD9CE80&list=PLHozUg3C3PKGaDTtwcxveskbm87N8pr3t) linkinden yapılabilecek.
+
+
 ***
