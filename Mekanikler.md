@@ -1,0 +1,1 @@
+Oyun mekaniklerinin açıklamaları burada yer alacak.
