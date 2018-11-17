@@ -3,6 +3,8 @@ Oyun mekaniklerinin açıklamaları burada yer alacak.
 # İlerleyen Tahta
 Oyun tahtası, ileri doğru hareketi simüle etmek için en alt satırı yok ederek, en üste yeni satır ekleyecek. Eklenen yeni satırda düşman(lar) yer alacak. Böylece sürekli ileri doğru düşmanları öldürerek hareket ediliyor hissiyatı oluşacak.
 
+Detaylar için: [TIKLA](https://github.com/SMUB/ilerlemeli-saNtranc/wiki/BB-Oyun-Tahtas%C4%B1-ve-%C4%B0lerleme)
+
 Yeni eklenen satırlarda düşman yerine malzeme kasaları da olabilir. Bu kasalar bize yeni taşlar ekleyebilmemiz için puan verecek.
 
 # Yeni Taşlar Ekleyebilmek
